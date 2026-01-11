@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
+
+# Next.js demo
+demo/.next/
+demo/out/
+demo/next-env.d.ts
